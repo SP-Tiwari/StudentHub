@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+ xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+ xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+ x:Class="StudentHub.MainPage"
+ BackgroundColor="#F3F6FA">
+    <ScrollView Orientation="Vertical">
+        <VerticalStackLayout Padding="18" Spacing="18">
+            <VerticalStackLayout Spacing="4">
+                <Label Text="StudentHub"
+           FontSize="25" FontAttributes="Bold"
+           TextColor="#17365D" />
+                <Label Text="Responsive overview"
+           TextColor="#52657A" />
+            </VerticalStackLayout>
+            <!-- Featured panel with an overlay badge -->
+            <AbsoluteLayout HeightRequest="130">
+                <Border BackgroundColor="#EAF2FB"
+            Stroke="#C7D8EA"
+            Padding="16"
+            AbsoluteLayout.LayoutBounds="0,0,1,1"
+            AbsoluteLayout.LayoutFlags="All">
+                    <VerticalStackLayout VerticalOptions="Center"
+                          Spacing="5">
+                        <Label Text="Current academic session"
+             FontSize="16" FontAttributes="Bold"
+             TextColor="#17365D" />
+                        <Label Text="Admissions and course activity"
+             TextColor="#52657A" />
+                    </VerticalStackLayout>
+                </Border>
+                <Border BackgroundColor="#198754"
+            Padding="8,4"
+            StrokeThickness="0"
+            AbsoluteLayout.LayoutBounds="1,0,AutoSize,AutoSize"
+            AbsoluteLayout.LayoutFlags="PositionProportional">
+                    <Label Text="ACTIVE" TextColor="White"
+            FontSize="10" FontAttributes="Bold" />
+                </Border>
+            </AbsoluteLayout>
+            <Label Text="Quick statistics"
+          FontSize="18" FontAttributes="Bold"
+          TextColor="#17365D" />
+            <!-- Cards wrap when the available width is limited -->
+            <FlexLayout Direction="Row"
+               Wrap="Wrap"
+               JustifyContent="SpaceBetween"
+               AlignItems="Stretch">
+                <Border FlexLayout.Basis="220"
+            FlexLayout.Grow="1"
+            Margin="5" Padding="14"
+            BackgroundColor="White"
+            Stroke="#DCE4ED">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Total students"
+             TextColor="#52657A" />
+                        <Label Text="128" FontSize="25"
+             FontAttributes="Bold"
+             TextColor="#17365D" />
+                    </VerticalStackLayout>
+                </Border>
+                <Border FlexLayout.Basis="220"
+            FlexLayout.Grow="1"
+            Margin="5" Padding="14"
+            BackgroundColor="White"
+            Stroke="#DCE4ED">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Active courses"
+             TextColor="#52657A" />
+                        <Label Text="06" FontSize="25"
+             FontAttributes="Bold"
+             TextColor="#17365D" />
+                    </VerticalStackLayout>
+                </Border>
+                <Border FlexLayout.Basis="220"
+            FlexLayout.Grow="1"
+            Margin="5" Padding="14"
+            BackgroundColor="White"
+            Stroke="#DCE4ED">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="New registrations"
+             TextColor="#52657A" />
+                        <Label Text="18" FontSize="25"
+             FontAttributes="Bold"
+             TextColor="#17365D" />
+                    </VerticalStackLayout>
+                </Border>
+                <Border FlexLayout.Basis="220"
+            FlexLayout.Grow="1"
+            Margin="5" Padding="14"
+            BackgroundColor="White"
+            Stroke="#DCE4ED">
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="Pending reviews"
+             TextColor="#52657A" />
+                        <Label Text="04" FontSize="25"
+             FontAttributes="Bold"
+             TextColor="#17365D" />
+                    </VerticalStackLayout>
+                </Border>
+            </FlexLayout>
+            <Label Text="Actions"
+          FontSize="18" FontAttributes="Bold"
+          TextColor="#17365D" />
+            <Button Text="Add student"
+           Clicked="OnAddStudentClicked" />
+            <Button Text="Refresh overview"
+           Clicked="OnRefreshClicked"
+           BackgroundColor="#52657A" />
+            <Label x:Name="StatusLabel"
+          Text="Overview loaded."
+          TextColor="#52657A" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

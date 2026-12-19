@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CustomHandlerDemo/CustomHandlerDemo.csproj" Id="0d2dad2f-aaa9-432a-bfa7-d180d56a52bd" />
+  <Project Path="StudentHub/StudentHub.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
